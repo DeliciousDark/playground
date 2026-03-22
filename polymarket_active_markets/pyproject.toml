@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "polymarket-active-markets"
+version = "0.1.0"
+description = "Fetch active Polymarket markets, export CSV, and visualize them with Streamlit."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+  "requests>=2.31.0",
+  "pandas>=2.0.0",
+  "streamlit>=1.30.0",
+]
+
+[project.scripts]
+polymarket-fetch = "polymarket_active_markets.cli:main"
+polymarket-scheduler = "polymarket_active_markets.scheduler:main"
+
+[tool.setuptools.packages.find]
+include = ["polymarket_active_markets*"]

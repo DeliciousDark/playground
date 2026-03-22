@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ashare-financial-model"
+version = "0.1.0"
+description = "A-share financial statement scoring web app with Chinese GAAP-oriented evaluation logic."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+ashare-financial-model = "ashare_financial_model.app:main"
+
+[tool.setuptools.packages.find]
+include = ["ashare_financial_model*"]
